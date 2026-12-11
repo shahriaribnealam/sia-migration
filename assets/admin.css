@@ -1,0 +1,34 @@
+.sia-migration h1 { display: flex; align-items: center; gap: 8px; }
+.sia-migration h1 .dashicons { font-size: 30px; width: 30px; height: 30px; color: #2271b1; }
+.sia-migration .sc-sub { font-weight: 400; color: #646970; font-size: 16px; }
+.sia-migration .sc-grid { display: grid; grid-template-columns: 1fr; gap: 20px; max-width: 1100px; margin-top: 16px; }
+.sia-migration .sc-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 8px 24px 20px; }
+.sia-migration .sc-card h2 { font-size: 17px; }
+.sia-migration .sc-choice { display: flex; gap: 10px; align-items: flex-start; padding: 8px 10px; border-radius: 6px; cursor: pointer; }
+.sia-migration .sc-choice:hover { background: #f6f7f7; }
+.sia-migration .sc-choice input { margin-top: 2px; }
+.sia-migration .sc-full { border: 1px solid #c3dbef; background: #f0f6fc; margin: 12px 0 6px; }
+.sia-migration .sc-parts { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 2px 12px; padding-left: 18px; }
+.sia-migration .sc-parts.sc-disabled { opacity: .55; }
+.sia-migration .sc-advanced { margin: 14px 0 4px; }
+.sia-migration .sc-advanced summary { cursor: pointer; color: #2271b1; }
+.sia-migration .sc-buttons { display: flex; align-items: center; gap: 16px; margin-top: 18px; }
+.sia-migration .sc-bar { height: 14px; background: #f0f0f1; border-radius: 7px; overflow: hidden; margin: 18px 0 8px; }
+.sia-migration .sc-bar-fill { height: 100%; width: 0; background: linear-gradient(90deg, #2271b1, #3582c4); transition: width .4s; }
+.sia-migration .sc-progress-line { display: flex; gap: 14px; align-items: baseline; }
+.sia-migration .sc-percent { font-weight: 600; font-size: 15px; min-width: 52px; }
+.sia-migration .sc-elapsed { margin-left: auto; color: #646970; }
+.sia-migration #sc-notice { margin-top: 14px; padding: 10px 14px; border-left: 4px solid #00a32a; background: #edfaef; }
+.sia-migration #sc-notice.sc-is-error { border-color: #d63638; background: #fcf0f1; }
+.sia-migration .sc-table td { vertical-align: middle; }
+.sia-migration .sc-file code { font-size: 12px; word-break: break-all; background: none; padding: 0; }
+.sia-migration .sc-actions { white-space: nowrap; }
+.sia-migration .sc-actions .dashicons { font-size: 16px; width: 16px; height: 16px; vertical-align: text-bottom; }
+.sia-migration .sc-delete { color: #b32d2e; border-color: #b32d2e; }
+.sia-migration .sc-delete.sc-highlight { background: #b32d2e; color: #fff; }
+.sia-migration .sc-row-note { white-space: normal; color: #b32d2e; margin-top: 6px; font-size: 12px; }
+.sia-migration .sc-error { color: #d63638; }
+.sia-migration .sc-warn { color: #996800; cursor: pointer; }
+.sia-migration .sc-empty { color: #646970; font-style: italic; }
+.sia-migration .sc-steps li { margin-bottom: 8px; line-height: 1.7; }
+.sia-migration .sc-steps .button .dashicons { vertical-align: text-bottom; }
